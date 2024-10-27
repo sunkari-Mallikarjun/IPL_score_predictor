@@ -47,7 +47,7 @@ def predict():
     input_data.extend([runs, wickets, overs, runs_last_5, wickets_last_5])
     predicted_score = make_prediction(input_data)
 
-    return jsonify({"predicted_score": f"would lie between {predicted_score+10} and {predicted_score-10}"})
+    return jsonify({"predicted_score": f"would lie between {predicted_score-10} and {predicted_score + 10}"})
 
 if __name__ == '__main__':
     app.run(debug=True)

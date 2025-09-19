@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+env/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Models / large files (ignore or remove if you want them tracked differently)
+*.pkl
+*.h5
+*.ckpt
+
+# Logs
+*.log
